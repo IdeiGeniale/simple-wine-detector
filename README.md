@@ -21,20 +21,20 @@ Windows:
 pip install pyinstaller
 pyinstaller --onefile --windowed simple-wine-detector.py
 ```
-(the Windows output is in /dist/simple-wine-detector.exe)
+(the Windows output is in dist/simple-wine-detector.exe)
 
 macOS:
 ```
 python3 -m pip install pyinstaller
 pyinstaller --onedir --windowed simple-wine-detector.py
 ```
-(the macOS output is in /dist/simple-wine-detector.app)
+(the macOS output is in dist/simple-wine-detector.app)
 
 Linux (executable):
 ```
 python3 -m venv .venv && source .venv/bin/activate && pip install pyinstaller && pyinstaller --clean --noconfirm --onedir --windowed simple-wine-detector.py
 ```
-(the Linux output is in /dist/simple-wine-detector)
+(the Linux output is in dist/simple-wine-detector)
 
 Linux (AppImage, optional (you NEED to have appimagetool in the directory that you're compiling the source in):
 ```
