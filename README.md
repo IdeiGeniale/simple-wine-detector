@@ -8,6 +8,11 @@ Literally just download the AppImage (run ``` chmod +x simple-wine-detector-1.0-
 To compile the project yourself, you need:
 - Python itself (recommended 3.11 or later)
 - Tkinter and other libraries (all libs that this project uses are present in standard Python installs.)
+- venv (for compiling on Linux)
+If Tkinter  or venv aren't present for you on Linux, run:
+```
+sudo apt install python3-tk python3-venv
+```
 
 **How to compile it yourself on Windows, macOS and Linux (run these commands in the same directory where the source python file is located)**:
 
